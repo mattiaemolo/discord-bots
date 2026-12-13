@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="Discord Moderation and Ticket Bots banner" width="100%">
-</p>
-
 # Discord Moderation and Ticket Bots
 
 Moderation, ticket and logging bots for Italian Discord servers.
